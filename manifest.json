@@ -18,7 +18,6 @@
   "permissions": [
     "alarms",
     "storage",
-    "scripting",
     "notifications",
     "windows"
   ],
